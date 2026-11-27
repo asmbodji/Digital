@@ -1,5 +1,5 @@
 var typed = new Typed(".typing",{
-    strings:["Industrial computer technician","Machine vision technician","Web, mobile Developer"],
+    strings:["IT manager junior","Web, mobile Developer"],
     typeSpeed:100,
     BackSpeed:60,
     loop:true
